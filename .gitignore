@@ -2,3 +2,4 @@ mission/
 __pycache__/
 .pytest_cache/
 .env
+notes.md
