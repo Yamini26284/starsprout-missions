@@ -33,7 +33,6 @@ starsprout-missions/
 │   ├── test_generator.py
 │   ├── test_validation.py
 │   └── test_api.py
-├── notes.md             # Decision log (mistakes and trade-offs)
 ├── pytest.ini
 ├── requirements.txt
 └── README.md
@@ -218,7 +217,7 @@ The suite has 50 tests:
 | **`deque(maxlen=5)` with a lock**                              | The oldest mission drops automatically, so memory is bounded, and the lock keeps the store safe under concurrent requests.                                                                                    |
 | **Booleans rejected for `difficulty`**                         | In Python `True` is an `int`, so `true` would otherwise pass as level 1.                                                                                                                                      |
 
-A log of mistakes and trade-offs made along the way is in [`notes.md`](notes.md).
+
 
 ### Known limitations
 
