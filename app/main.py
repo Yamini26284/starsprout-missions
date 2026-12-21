@@ -38,6 +38,7 @@ def mission_types():
         }
     },
 )
+
 async def create_mission(request: Request):
     try:
         body = await request.json()
